@@ -37,6 +37,7 @@ import EquipmentClassification from './pages/EquipmentClassification';
 import CompanySettings from './pages/CompanySettings';
 import FleetMap from './pages/FleetMap';
 import IoTDevices from './pages/IoTDevices';
+import DredgerTelemetry from './pages/DredgerTelemetry';
 import FuelTracking from './pages/FuelTracking';
 import EngineHours from './pages/EngineHours';
 import AlertRules from './pages/AlertRules';
@@ -93,6 +94,7 @@ const ROUTE_ROLES = {
   '/equipment-classification': ['ADMIN', 'SUPER_ADMIN'],
   '/company-settings': ['ADMIN', 'SUPER_ADMIN', 'MANAGER'],
   '/fleet-map': ALL_ROLES,
+  '/dredger-telemetry': ALL_ROLES,
   '/iot-devices': ['ADMIN', 'SUPER_ADMIN', 'MANAGER', 'FLEET_MANAGER'],
   '/fuel-tracking': [...ADMIN_MANAGER_ENGINEER, 'CHIEF_ENGINEER'],
   '/engine-hours': [...ADMIN_MANAGER_ENGINEER, 'CHIEF_ENGINEER'],
@@ -142,6 +144,7 @@ export default function App() {
             <Route path="equipment-classification" element={<RoleRoute path="/equipment-classification"><EquipmentClassification /></RoleRoute>} />
             <Route path="company-settings" element={<RoleRoute path="/company-settings"><CompanySettings /></RoleRoute>} />
             <Route path="fleet-map" element={<RoleRoute path="/fleet-map"><FleetMap /></RoleRoute>} />
+            <Route path="dredger-telemetry" element={<RoleRoute path="/dredger-telemetry"><DredgerTelemetry /></RoleRoute>} />
             <Route path="iot-devices" element={<RoleRoute path="/iot-devices"><IoTDevices /></RoleRoute>} />
             <Route path="fuel-tracking" element={<RoleRoute path="/fuel-tracking"><FuelTracking /></RoleRoute>} />
             <Route path="engine-hours" element={<RoleRoute path="/engine-hours"><EngineHours /></RoleRoute>} />

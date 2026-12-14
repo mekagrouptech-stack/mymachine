@@ -74,6 +74,7 @@ const ALL_MENU_ITEMS = [
     type: 'group',
     label: 'IoT & Tracking',
     children: [
+      { key: '/dredger-telemetry', icon: <DashboardOutlined />, label: 'Live Telemetry', roles: ALL_ROLES },
       { key: '/iot-devices', icon: <DatabaseOutlined />, label: 'IoT Devices', roles: ['ADMIN', 'SUPER_ADMIN', 'MANAGER', 'FLEET_MANAGER'] },
       { key: '/fuel-tracking', icon: <HeatMapOutlined />, label: 'Fuel Tracking', roles: [...ADMIN_MANAGER_ENGINEER, 'CHIEF_ENGINEER'] },
       { key: '/engine-hours', icon: <ClockCircleOutlined />, label: 'Engine Hours', roles: [...ADMIN_MANAGER_ENGINEER, 'CHIEF_ENGINEER'] },

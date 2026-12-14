@@ -50,6 +50,7 @@ import assetCertificateRoutes from './routes/assetCertificates.js';
 import complianceRoutes from './routes/compliance.js';
 import alertManagementRoutes from './routes/alertManagement.js';
 import documentRoutes from './routes/documents.js';
+import bariumSodiumRoutes from './routes/bariumSodium.js';
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -121,6 +122,7 @@ apiRouter.use('/asset-certificates', assetCertificateRoutes);
 apiRouter.use('/compliance', complianceRoutes);
 apiRouter.use('/alerts', alertManagementRoutes);
 apiRouter.use('/documents', documentRoutes);
+apiRouter.use('/telemetry', bariumSodiumRoutes);
 
 apiRouter.get('/health', (req, res) => {
   res.json({ status: 'ok', message: 'Ship PMS API is running' });
